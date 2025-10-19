@@ -1,0 +1,1 @@
+This a group realtime group chat app.I made this just for learning the work flow of the webscoket.io on node environment and the application is super working on my local machine.You also can run this by cloning the repo and run basic commands like npm install,npm start.
